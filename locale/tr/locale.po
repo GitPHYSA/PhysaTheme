@@ -1,0 +1,107 @@
+# Osman Durmaz <osmandurmaz@hotmail.de>, 2022.
+# Uğur Koçak <ugurkocak@hotmail.com>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-11-19T11:06:19+00:00\n"
+"PO-Revision-Date: 2025-03-14 19:53+0000\n"
+"Last-Translator: Uğur Koçak <ugurkocak@hotmail.com>\n"
+"Language-Team: Turkish <http://translate.pkp.sfu.ca/projects/ojs/"
+"themes-default/tr/>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "plugins.themes.physa.name"
+msgstr "PHYSA Theme"
+
+msgid "plugins.themes.physa.description"
+msgstr "A PHYSA-branded journal theme with deep navy, warm white and gold accents."
+
+msgid "plugins.themes.physa.option.typography.label"
+msgstr "Tipografi"
+
+msgid "plugins.themes.physa.option.typography.description"
+msgstr "Bu dergiye uygun bir yazı tipi kombinasyonu seçiniz."
+
+msgid "plugins.themes.physa.option.typography.notoSans"
+msgstr ""
+"Noto Sans: Geniş dil desteği için Google tarafından tasarlanan font "
+"ailesidir."
+
+msgid "plugins.themes.physa.option.typography.notoSerif"
+msgstr "Noto Serif: Google'ın serif (tırnaklı) bir yazı tipi ailesidir."
+
+msgid "plugins.themes.physa.option.typography.notoSerif_notoSans"
+msgstr ""
+"Noto Serif / Noto Sans: Serif başlıkları ve sans-serif gövde metni ile "
+"tamamlayıcı bir eşleştirme sağlar."
+
+msgid "plugins.themes.physa.option.typography.notoSans_notoSerif"
+msgstr ""
+"Noto Sans / Noto Serif: Sans-serif başlıkları ve serif gövde metni ile "
+"tamamlayıcı bir eşleştirme sağlar."
+
+msgid "plugins.themes.physa.option.typography.lato"
+msgstr "Lato: Popüler bir modern sans-serif yazı tipi."
+
+msgid "plugins.themes.physa.option.typography.lora"
+msgstr ""
+"Lora: Çevrimiçi okumak için iyi tasarlanmış geniş bir serif (tırnaklı) yazı "
+"tipi."
+
+msgid "plugins.themes.physa.option.typography.lora_openSans"
+msgstr ""
+"Lora / Open Sans: Serif başlıkları ve sans-serif gövde metni ile eşleştirme "
+"sağlar."
+
+msgid "plugins.themes.physa.option.colour.label"
+msgstr "Renk"
+
+msgid "plugins.themes.physa.option.colour.description"
+msgstr "Üst kısım için bir renk seçin."
+
+msgid "plugins.themes.physa.option.showDescriptionInJournalIndex.option"
+msgstr "Ana sayfada dergi özetini göster."
+
+msgid "plugins.themes.physa.option.useHomepageImageAsHeader.label"
+msgstr "Üst Kısım Arkaplan Resmi"
+
+msgid "plugins.themes.physa.option.useHomepageImageAsHeader.description"
+msgstr ""
+"Bir ana sayfa resmi yüklendiğinde, ana sayfadaki normal başlık konumu yerine "
+"başlığın arka planında görüntüleyin."
+
+msgid "plugins.themes.physa.option.useHomepageImageAsHeader.option"
+msgstr "Anasayfa resmini başlık arkaplanı olarak kullan."
+
+msgid "plugins.themes.physa.option.displayStats.label"
+msgstr "Kullanım istatistikleri gösterim ayarları"
+
+msgid "plugins.themes.physa.option.displayStats.none"
+msgstr "Makale kullanıcı istatistikleri grafiğini okurlara gösterme."
+
+msgid "plugins.themes.physa.option.displayStats.bar"
+msgstr "Kullanım istatistiklerini göstermek için sütun grafiği kullan."
+
+msgid "plugins.themes.physa.option.displayStats.line"
+msgstr "Kullanım istatistiklerini göstermek için çizgi grafiği kullan."
+
+msgid "plugins.themes.physa.displayStats.monthInitials"
+msgstr "Oca Şub Mar Nis May Haz Tem Ağu Eyl Eki Kas Ara"
+
+msgid "plugins.themes.physa.displayStats.downloads"
+msgstr "İndirmeler"
+
+msgid "plugins.themes.physa.displayStats.noStats"
+msgstr "İndirme verisi henüz mevcut değil."
+
+msgid "plugins.themes.physa.nextSlide"
+msgstr "Sonraki slayt"
+
+msgid "plugins.themes.physa.prevSlide"
+msgstr "Önceki slayt"

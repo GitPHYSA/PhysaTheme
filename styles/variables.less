@@ -1,0 +1,111 @@
+/**
+ * @file plugins/themes/physa/styles/variables.less
+ *
+ * Copyright (c) 2014-2021 Simon Fraser University
+ * Copyright (c) 2003-2021 John Willinsky
+ * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
+ *
+ * @brief Common variables used through the the theme styles. They provide a
+ *  fully separated interface for defining variables, so that changes desired on
+ *  the frontend won't impact the backend.
+ */
+//
+// Colors
+//
+
+// Background
+@bg:                     #F4F6FB;
+@bg-shade:               #E6EBF5;
+@bg-base:                #16356A; // PHYSA navy, customizable in theme settings
+@bg-card:                #FBFCFE;
+@ink:                    #0D1B33;
+@deep:                   #0B1B3C;
+@amber:                  #A5661C;
+@muted:                  #566079;
+@rule:                   #D2D9E7;
+@mist:                   #E3E9F4;
+
+// Primary "anchor" color for links
+@primary:                #2B4E9F;
+@primary-lift:           #16356A;
+
+// Yes/no, success/error, on/off, go/stop, etc. Typically green and red.
+@yes:                    #00b24e;
+@no:                     #ff4040;
+
+// Text
+@text:                   @ink;
+@text-light:             @muted;
+@text-bg-base:           #F4F6FB;
+
+// Border colors
+@bg-border-color:        @rule;
+@bg-base-border-color:   rgba(244,246,251,0.2);
+
+//
+// Spacing
+//
+// The baseline size should be used to achieve consistent vertical rhythm. All
+// vertical margins, padding, line-height and block heights should use a
+// multiple of this baseline (or half). Where appropriate, horizontal
+// spacings should also use this baseline. However, in some cases with inline
+// elements it is more appropriate to use an `em` spacing.
+//
+@rem:                    16px;
+@base:                   0.714rem;
+@half:                   0.357rem;
+@double:                 1.43rem;
+@triple:                 2.143rem;
+@quadruple:              2.857rem;
+
+//
+// Typography
+//
+@font:                   "Public Sans", "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+@font-heading:           "Newsreader", "Iowan Old Style", Georgia, "Times New Roman", serif;
+@font-site-title:        @font-heading;
+@font-mono:              "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+@font-sml:               0.93rem;
+@line-sml:               1.43rem;
+@font-base:              1rem;
+@line-base:              1.43rem;
+@line-base-large:        1.785rem; // large blocks of text
+@font-bump:              1.143rem;
+@line-bump:              1.43rem;
+@font-lead:              1.285rem;
+@line-lead:              2.143rem;
+@font-header:            1.714rem;
+@line-header:            2.143rem;
+
+// Font weights
+@normal:                 400;
+@bold:                   700;
+
+//
+// Borders
+//
+@bg-border:              1px solid @bg-border-color;
+@form-border:            1px solid rgba(0,0,0,0.4);
+@radius:                 4px;
+
+
+//
+// Screen width breakpoints
+//
+@screen-phone:                480px;
+@screen-tablet:               768px;
+@screen-tablet-container:     @screen-tablet - 40px;
+@screen-desktop:              992px;
+@screen-desktop-container:    @screen-desktop - 40px;
+@screen-lg-desktop:           1200px;
+@screen-lg-desktop-container: @screen-lg-desktop - 40px;
+
+// Fixed widths and heights
+@sidebar-width:               300px;
+@logo-height:                 8.571rem;
+
+// Base URL
+// The base URL is set appropriately before the LESS stylesheet is compiled and
+// will point to the theme's base directory. The variable can be used to point
+// to image and font assets.
+@base-url:                   ''; // Leave empty
