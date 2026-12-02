@@ -33,6 +33,16 @@ step is required on the server. If you edit styles locally, copy `styles/` into
 
 ## Changelog
 
+### 2.1.2.0
+- Editorial masthead page (`/about/editorialMasthead`) re-set as a printed board page:
+  a centred 880 px sheet, mono office colophon under the title, ruled mono section
+  headings, two-column grid of entries (bold name, italic affiliation), ORCID badges
+  kept, single column under 768 px. The `2025 –` term lines are hidden; the
+  "View Editorial History" line is set in small caps mono.
+- The office name / address / e-mail under the title come from a CSS `content` string
+  (OJS exposes no field for them here) — edit `.page_masthead > h1:after` in
+  `styles/physa.less` to change them.
+
 ### 2.1.1.0
 - Homepage *Current Issue* drops the cover; the publication date sits inline to the
   right of the volume line.

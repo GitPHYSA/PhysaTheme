@@ -13,7 +13,7 @@
 <version>
 	<application>physa</application>
 	<type>plugins.themes</type>
-	<release>2.1.1.0</release>
+	<release>2.1.2.0</release>
 	<date>2026-11-14</date>
 	<lazy-load>1</lazy-load>
 	<class>PhysaThemePlugin</class>
